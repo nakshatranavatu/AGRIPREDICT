@@ -1,0 +1,10 @@
+venv/
+node_modules/
+*.joblib
+*.pkl
+*.csv
+__pycache__/
+*.pyc
+dist/
+build/
+.env
